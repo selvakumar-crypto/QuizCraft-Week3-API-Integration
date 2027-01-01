@@ -1,0 +1,48 @@
+{
+    "selva": [
+        {
+            "deck": "Online Trivia - Medium",
+            "score": 2,
+            "total": 5
+        },
+        {
+            "deck": "Python Basics",
+            "score": 3,
+            "total": 5
+        },
+        {
+            "deck": "Python Basics",
+            "score": 0,
+            "total": 5
+        }
+    ],
+    "selvakumar": [
+        {
+            "deck": "Online Trivia - Medium",
+            "score": 0,
+            "total": 3
+        }
+    ],
+    "Selvakumar": [
+        {
+            "deck": "Python Basics",
+            "score": 4,
+            "total": 5
+        },
+        {
+            "deck": "Online Trivia - Medium",
+            "score": 0,
+            "total": 3
+        },
+        {
+            "deck": "Online Trivia - Medium",
+            "score": 2,
+            "total": 3
+        },
+        {
+            "deck": "Python Basics",
+            "score": 3,
+            "total": 5
+        }
+    ]
+}

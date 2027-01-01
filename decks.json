@@ -1,0 +1,112 @@
+[
+    {
+        "name": "Python Basics",
+        "questions": [
+            {
+                "prompt": "Which keyword is used to define a function in Python?",
+                "correct_answer": "def",
+                "choices": [
+                    "function",
+                    "def",
+                    "fun",
+                    "define"
+                ]
+            },
+            {
+                "prompt": "Which data type stores True or False?",
+                "correct_answer": "bool",
+                "choices": [
+                    "int",
+                    "str",
+                    "bool",
+                    "list"
+                ]
+            },
+            {
+                "prompt": "Which symbol starts a single-line comment in Python?",
+                "correct_answer": "#",
+                "choices": [
+                    "//",
+                    "#",
+                    "/*",
+                    "--"
+                ]
+            },
+            {
+                "prompt": "Which function displays output in Python?",
+                "correct_answer": "print()",
+                "choices": [
+                    "show()",
+                    "echo()",
+                    "print()",
+                    "write()"
+                ]
+            },
+            {
+                "prompt": "Which collection stores key-value pairs?",
+                "correct_answer": "dictionary",
+                "choices": [
+                    "tuple",
+                    "set",
+                    "dictionary",
+                    "string"
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Computer Fundamentals",
+        "questions": [
+            {
+                "prompt": "What does CPU stand for?",
+                "correct_answer": "Central Processing Unit",
+                "choices": [
+                    "Central Processing Unit",
+                    "Computer Personal Unit",
+                    "Central Program Utility",
+                    "Control Power Unit"
+                ]
+            },
+            {
+                "prompt": "Which device is used to enter text?",
+                "correct_answer": "Keyboard",
+                "choices": [
+                    "Monitor",
+                    "Keyboard",
+                    "Speaker",
+                    "Projector"
+                ]
+            },
+            {
+                "prompt": "Which memory is volatile?",
+                "correct_answer": "RAM",
+                "choices": [
+                    "ROM",
+                    "SSD",
+                    "RAM",
+                    "DVD"
+                ]
+            },
+            {
+                "prompt": "Which one is an operating system?",
+                "correct_answer": "Linux",
+                "choices": [
+                    "Python",
+                    "Linux",
+                    "HTML",
+                    "MySQL"
+                ]
+            },
+            {
+                "prompt": "What is the full form of URL?",
+                "correct_answer": "Uniform Resource Locator",
+                "choices": [
+                    "Universal Record Link",
+                    "Uniform Resource Locator",
+                    "User Reference Line",
+                    "Unified Resource List"
+                ]
+            }
+        ]
+    }
+]
